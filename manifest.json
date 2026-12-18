@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Visual CSS Inspector",
+  "short_name": "CSS Inspector",
+  "version": "0.7.4",
+  "description": "Hover any element to see its computed CSS, colors, Tailwind classes and box model, or edit its colors, borders, radius, shadow and opacity live. Copy anything in one click. Runs locally.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Visual CSS Inspector",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "commands": {
+    "toggle-inspect": {
+      "suggested_key": {
+        "default": "Alt+Shift+I",
+        "mac": "Alt+Shift+I"
+      },
+      "description": "Start / stop inspecting the current tab"
+    },
+    "toggle-edit": {
+      "suggested_key": {
+        "default": "Alt+Shift+E",
+        "mac": "Alt+Shift+E"
+      },
+      "description": "Start / stop editing styles on the current tab"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
