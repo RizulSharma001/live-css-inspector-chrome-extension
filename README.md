@@ -1,8 +1,18 @@
 # Visual CSS Inspector
 
-Inspect a web page, try style changes, and copy CSS from a floating glass panel. Visual CSS Inspector runs as a Chrome Manifest V3 extension. The extension is ready to load from the repository root.
+A Chrome extension for inspecting and editing CSS directly on a page. Hover over an element, pin its computed styles, then try a change and copy the CSS or Tailwind classes.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/inspect-a-button-dark.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/inspect-a-button.jpg">
+  <img alt="Visual CSS Inspector pinned to the Book stay button on a sample cabin listing. The Overview tab shows its blue background, 14 px radius and padding." src="docs/images/inspect-a-button.jpg" width="908">
+</picture>
+
+*The sample page above shows the pinned `button.book-stay` element in the v0.7.4 preview.* [Light view](docs/images/inspect-a-button.jpg) · [Dark view](docs/images/inspect-a-button-dark.jpg)
 
 ## Install
+
+This Manifest V3 extension loads directly from the repository root.
 
 1. Download the repository ZIP and extract it, or clone the repository.
 2. Open `chrome://extensions` in Chrome 116 or later and enable **Developer mode**.
@@ -15,7 +25,12 @@ To update an unpacked copy, replace the files in its folder, click **Reload** on
 
 Choose **Inspect** and move over an element. Click or press **P** to pin its details. Drag a panel by its header. Use the navigation arrows to inspect related elements. The six tabs show an overview, computed CSS, Tailwind classes, box dimensions, HTML and live edits.
 
-Choose **Edit styles** to change a background, text, border, radius, shadow or opacity. Choose **All matching** to apply an edit to a selector. Check the match count before making changes. Hold **Compare** to see the starting appearance. Use **Reset all** to remove edits from the page. Reloading the page clears temporary changes.
+| Measure spacing in **Box** | Preview a color in **Edit** |
+| --- | --- |
+| ![Box model of the Book stay button with 12 px vertical and 30 px horizontal padding](docs/images/box-model.jpg) | ![Dark editor showing the new indigo background and the Copy CSS and Copy Tailwind buttons](docs/images/live-color-edit.jpg) |
+| The button is 46 px tall. Its 22 px line height plus 12 px of padding above and below account for the full height. | Change the background from `#2563EB` to `#5856D6`. Hold **Compare** to see the original blue, then choose **Copy CSS** to export the change. |
+
+Choose **Edit styles** to change a background, text, border, radius, shadow or opacity. Choose **All matching** to apply an edit to a selector. Check the match count before making changes. Use **Reset all** to remove edits from the page. Reloading the page clears temporary changes.
 
 In Settings, choose Light, Dark or System, toggle edge refraction and the box model, and select HEX, RGB or HSL. At 100% transparency the panel interior is clear. Labels and controls retain their own backgrounds. Reduce transparency for dense pages.
 
